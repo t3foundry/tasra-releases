@@ -3,13 +3,13 @@
   "network": "testnet",
   "chainId": 43113,
   "deploymentId": "tasra-fuji-v1",
-  "revision": 2,
+  "revision": 3,
   "status": "active",
-  "protocolVersion": "0.5.5",
+  "protocolVersion": "0.5.6",
   "verifiedAt": {
-    "blockNumber": "62520869",
-    "blockHash": "0xa402dad6cd4af148b6f40520534e7ae2afc32dfafe28d1d72df1a8c7fe5d215d",
-    "timestamp": "2026-12-12T12:12:21Z"
+    "blockNumber": "62527041",
+    "blockHash": "0x57d9b873d45fe9b6d07fab67b10884be9eb8e5be1e4319021b4a733851159eb1",
+    "timestamp": "2026-12-12T14:41:37Z"
   },
   "contracts": [
     {
@@ -55,8 +55,8 @@
       },
       "create2": null,
       "proxy": {
-        "implementation": "0xee16e41c11787e2c6717b2d7c4fef4047c8a6dd8",
-        "runtimeCodeHash": "0xf7e8f4cb9a33e3e287e50d01ed2b0e28d96709cfe8b9765f85efad71dde18814",
+        "implementation": "0xbac9b81aaaf961e9bd541fafef1a75c780431dc3",
+        "runtimeCodeHash": "0x0cdd3b63829572ae5e587066a32a0c9dd65cf590723caace389ce7a1a7606c93",
         "upgradeAuthority": "0xE5085c8efD06Fc7538796E8F27A6284F30e49A01"
       }
     },
