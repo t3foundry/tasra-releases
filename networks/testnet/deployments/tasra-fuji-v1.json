@@ -3,19 +3,19 @@
   "network": "testnet",
   "chainId": 43113,
   "deploymentId": "tasra-fuji-v1",
-  "revision": 1,
+  "revision": 2,
   "status": "active",
-  "protocolVersion": "0.1.0",
+  "protocolVersion": "0.5.5",
   "verifiedAt": {
-    "blockNumber": "58623992",
-    "blockHash": "0x737fc2b0df49c887328d15763e0cafee1efa7fd98691f76f313a3f691800a233",
-    "timestamp": "2026-09-23T10:46:29Z"
+    "blockNumber": "62520869",
+    "blockHash": "0xa402dad6cd4af148b6f40520534e7ae2afc32dfafe28d1d72df1a8c7fe5d215d",
+    "timestamp": "2026-12-12T12:12:21Z"
   },
   "contracts": [
     {
       "name": "KeyRegistry",
       "address": "0x45F432aB5709e9920b5ec349D29663D7200A8C39",
-      "abi": "contracts/abi/0.1.0/KeyRegistry.json",
+      "abi": "contracts/abi/0.5.6/KeyRegistry.json",
       "runtimeCodeHash": "0x3083be2802f40967ff4e338bb7b3f7cf2fb6d5f073dde684d21a2a44abbbf354",
       "deployment": {
         "transactionHash": "0x0661dd733f11949413c7025f2a95b4068a82005dae33f98a236d86100f72410d",
@@ -23,15 +23,15 @@
       },
       "create2": null,
       "proxy": {
-        "implementation": "0x065640a77a253a12631b1cd00877e98f2616712c",
-        "runtimeCodeHash": "0xb6286d1ef6d8deccf1edcc030a5777cb78c7c7642ad6c7f3b384ceb76120a6ee",
+        "implementation": "0x1eb4836a6fee71f403aa453c7be699576af25290",
+        "runtimeCodeHash": "0x80c5002656d52986d51c65648700fed40a2c8b03cb003c5de10493766644d5fb",
         "upgradeAuthority": "0xE5085c8efD06Fc7538796E8F27A6284F30e49A01"
       }
     },
     {
       "name": "NodeRegistry",
       "address": "0x6366BE2f22F9Db9d7405c7E48B75bc415455784E",
-      "abi": "contracts/abi/0.1.0/NodeRegistry.json",
+      "abi": "contracts/abi/0.5.6/NodeRegistry.json",
       "runtimeCodeHash": "0x3083be2802f40967ff4e338bb7b3f7cf2fb6d5f073dde684d21a2a44abbbf354",
       "deployment": {
         "transactionHash": "0x1b06113dfbeec9e907a3ac5f898a8735d60653a7ae22d80b78455a14558d608b",
@@ -39,15 +39,15 @@
       },
       "create2": null,
       "proxy": {
-        "implementation": "0xfdfb2f4ca5b56b3f5ffdaf2148fca4f91407690e",
-        "runtimeCodeHash": "0xb70accaa20ef022eb393f5c15bde72a6db7fd4d9f42ce20ef60d9100feab2d6c",
+        "implementation": "0xa9bfbc41cb7e64eb3339186fbc4e04be63c61d99",
+        "runtimeCodeHash": "0x64dea36830b9f72441f5321045a2ece54f92468a84e05af0f7813260147d97b8",
         "upgradeAuthority": "0xE5085c8efD06Fc7538796E8F27A6284F30e49A01"
       }
     },
     {
       "name": "Settlement",
       "address": "0x6756F72d085595B0bF9AfF0a11aB960A75C56feB",
-      "abi": "contracts/abi/0.1.0/Settlement.json",
+      "abi": "contracts/abi/0.5.6/Settlement.json",
       "runtimeCodeHash": "0x3083be2802f40967ff4e338bb7b3f7cf2fb6d5f073dde684d21a2a44abbbf354",
       "deployment": {
         "transactionHash": "0xd8a3ac61f5e3ff233b68a597efe356c9265019bf4b3886c2db5d78553373598b",
@@ -55,15 +55,15 @@
       },
       "create2": null,
       "proxy": {
-        "implementation": "0x62e497adfbfd14aa701f6d22494475c6d7d51658",
-        "runtimeCodeHash": "0xd997380d34f95b6c4021f97ffd7f909853e21ebcd022c5f7be7141b32606e2f9",
+        "implementation": "0xee16e41c11787e2c6717b2d7c4fef4047c8a6dd8",
+        "runtimeCodeHash": "0xf7e8f4cb9a33e3e287e50d01ed2b0e28d96709cfe8b9765f85efad71dde18814",
         "upgradeAuthority": "0xE5085c8efD06Fc7538796E8F27A6284F30e49A01"
       }
     },
     {
       "name": "AccountantSlashing",
       "address": "0x135f8c695DeA25141b6b46C79f5ad8b55a62a5E4",
-      "abi": "contracts/abi/0.1.0/AccountantSlashing.json",
+      "abi": "contracts/abi/0.5.6/AccountantSlashing.json",
       "runtimeCodeHash": "0x3083be2802f40967ff4e338bb7b3f7cf2fb6d5f073dde684d21a2a44abbbf354",
       "deployment": {
         "transactionHash": "0xf8f2e81d1a0daa026c0aa0b5cdf8437b42d4f5f4e49214bf54b9176fbe273dc9",
@@ -71,15 +71,15 @@
       },
       "create2": null,
       "proxy": {
-        "implementation": "0x5f70903ecef47e3a9f14ef4ff46e168f61834510",
-        "runtimeCodeHash": "0xd334e57a5132e16434a64646528fd1d375ab4a132732a6718a298cfd9c5716eb",
+        "implementation": "0x97705e58f08724332ef5cf95da56b729e123c390",
+        "runtimeCodeHash": "0x91e2b95a1711a94e9efffad1d1f79cc4b94632c661782ad4488257a947c10b9b",
         "upgradeAuthority": "0xE5085c8efD06Fc7538796E8F27A6284F30e49A01"
       }
     },
     {
       "name": "VerifierSetRegistry",
       "address": "0x7A130C27d774E2167CEa2b18c62c9461b6a3C884",
-      "abi": "contracts/abi/0.1.0/VerifierSetRegistry.json",
+      "abi": "contracts/abi/0.5.6/VerifierSetRegistry.json",
       "runtimeCodeHash": "0x3083be2802f40967ff4e338bb7b3f7cf2fb6d5f073dde684d21a2a44abbbf354",
       "deployment": {
         "transactionHash": "0x5d4ee1dc4be2efccf634752f7a13525b452f7d54433fbec23c0872fd76356f0c",
@@ -87,15 +87,15 @@
       },
       "create2": null,
       "proxy": {
-        "implementation": "0x4d9f27e1595e7e8e68fb9fd46b09080bd3a552d7",
-        "runtimeCodeHash": "0xc1bce25118e634a1cb3f0f2c55a9b6b48fcd27103dce191e2b91af5e2eb71de7",
+        "implementation": "0x55e5e04dbc92f6d622e436b3a8e9c465055c9d69",
+        "runtimeCodeHash": "0x2e4ea414848126bd6409667225fcd989b535d7271e086709375b54cf5c6b3d41",
         "upgradeAuthority": "0xE5085c8efD06Fc7538796E8F27A6284F30e49A01"
       }
     },
     {
       "name": "AccountantSetRegistry",
       "address": "0x1875ac248AB2698F6F308d65a2B1336207Ee1738",
-      "abi": "contracts/abi/0.1.0/AccountantSetRegistry.json",
+      "abi": "contracts/abi/0.5.6/AccountantSetRegistry.json",
       "runtimeCodeHash": "0x3083be2802f40967ff4e338bb7b3f7cf2fb6d5f073dde684d21a2a44abbbf354",
       "deployment": {
         "transactionHash": "0x022cea10c2e3e6f233aac5cbf27be1da74f071efbce9141f46e3bfb10412b6d2",
@@ -103,15 +103,15 @@
       },
       "create2": null,
       "proxy": {
-        "implementation": "0xc09a7d35ce402a357a6d88b0a41b70c9e0f51a46",
-        "runtimeCodeHash": "0x04a384578c301fc647b2cf4a5ea7edfe0a67a17ebdf8b3405e70e959ad6c2487",
+        "implementation": "0x04a7a75a3a14a47828c04a4b1cc1761071dacbc6",
+        "runtimeCodeHash": "0x2909157c55a18a6dd5ff1f0b1235fc8a7cdb3e7d7987b8efa0faa0ff8032fd06",
         "upgradeAuthority": "0xE5085c8efD06Fc7538796E8F27A6284F30e49A01"
       }
     },
     {
       "name": "KeeperShareRegistry",
       "address": "0x2aaB4A4B4820b03C598daD1123e7b9dc9263f6B8",
-      "abi": "contracts/abi/0.1.0/KeeperShareRegistry.json",
+      "abi": "contracts/abi/0.5.6/KeeperShareRegistry.json",
       "runtimeCodeHash": "0x3083be2802f40967ff4e338bb7b3f7cf2fb6d5f073dde684d21a2a44abbbf354",
       "deployment": {
         "transactionHash": "0x15e7184c28151e25b0c52d281de2b47648b84aff86225164b81b24fdc3171d44",
@@ -119,15 +119,15 @@
       },
       "create2": null,
       "proxy": {
-        "implementation": "0x31dbfe6e7aec539867f96c5fbfac4aee58e79dc8",
-        "runtimeCodeHash": "0xc5dc23fe33a3be7478a2eb1c0e729efc598026cf660bc603422e15a8ea5e9c80",
+        "implementation": "0x09a5e18d7c9d8fd6bbacf7d1784636fd6058f16f",
+        "runtimeCodeHash": "0xf1158c855479b1b21ad5b0833c1307926f10bfdab19915ea65ab1711a155325a",
         "upgradeAuthority": "0xE5085c8efD06Fc7538796E8F27A6284F30e49A01"
       }
     },
     {
       "name": "LivenessRegistry",
       "address": "0x91d69133c6647e630000ea0AFa2c0B4C7d14037e",
-      "abi": "contracts/abi/0.1.0/LivenessRegistry.json",
+      "abi": "contracts/abi/0.5.6/LivenessRegistry.json",
       "runtimeCodeHash": "0x3083be2802f40967ff4e338bb7b3f7cf2fb6d5f073dde684d21a2a44abbbf354",
       "deployment": {
         "transactionHash": "0x1da9f2877b444fa02cd7415450063dfdb99edb3b145c905adc5aba4187b5f0e5",
@@ -135,15 +135,15 @@
       },
       "create2": null,
       "proxy": {
-        "implementation": "0xc0ea17eb3afd3bbce958a3e3b1661c611b808575",
-        "runtimeCodeHash": "0xd2eb668aed3a8ab514f4ac211cbc17c07caa6bcd44f9c2284ad78cf84330c7a0",
+        "implementation": "0xf3f5541c8195ab9239032937dc1fab4172f030d6",
+        "runtimeCodeHash": "0xc1359b443fdeaba655f8c09de7ebecf6375c4b6b86ef252026502d1e21ba08dd",
         "upgradeAuthority": "0xE5085c8efD06Fc7538796E8F27A6284F30e49A01"
       }
     },
     {
       "name": "ServiceRegistry",
       "address": "0x2d6c6c2caab8a6f286d7005b58682518580e3acd",
-      "abi": "contracts/abi/0.1.0/ServiceRegistry.json",
+      "abi": "contracts/abi/0.5.6/ServiceRegistry.json",
       "runtimeCodeHash": "0x3083be2802f40967ff4e338bb7b3f7cf2fb6d5f073dde684d21a2a44abbbf354",
       "deployment": {
         "transactionHash": "0x141b41ef851810e11fcce4e48c157f769d8e6eccd8e7390272571c8a80d9dfa1",
@@ -151,8 +151,8 @@
       },
       "create2": null,
       "proxy": {
-        "implementation": "0x58c0c2c4769674ba9ae228eb4b78dfd97fef6039",
-        "runtimeCodeHash": "0xaec794ddd798a29e669520054c2f31fbdb4668c6f21105a2f9abe5da08ed6251",
+        "implementation": "0x635d01774f2ed02c4c142ef7a93f6f9a303ff625",
+        "runtimeCodeHash": "0x269171cedeb840676586698497d770a0854334c3402e8b9a2898a10c3d38f131",
         "upgradeAuthority": "0xE5085c8efD06Fc7538796E8F27A6284F30e49A01"
       }
     },

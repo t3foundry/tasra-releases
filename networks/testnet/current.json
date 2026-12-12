@@ -4,6 +4,6 @@
   "chainId": 43113,
   "status": "active",
   "manifest": "deployments/tasra-fuji-v1.json",
-  "sha256": "1afbe07fd3aaa7293189a439c328919a3620860135722682243b2aabe5572e21",
+  "sha256": "68cd8d061bb3111223133bfd9b2fe0a5670c4ce9b0e629d1d0658356e8e48758",
   "reason": null
 }
