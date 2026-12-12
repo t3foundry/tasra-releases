@@ -9,6 +9,10 @@ This repository is the distribution channel: the `tasra-cli` binaries, the contr
 and the **network records** that tell the SDK where a deployment lives. The implementation
 repositories are private; everything needed to build against the network is here or on npm.
 
+<!-- tasra:current-release -->
+**Current release: [v0.5.6](https://github.com/t3foundry/tasra-releases/releases/tag/v0.5.6)** - certified (run `20261211T202600Z-f41966ca`), SDK `@t3foundry/tasra-sdk@0.5.6`. Machine-readable: [`releases/latest.json`](releases/latest.json).
+<!-- /tasra:current-release -->
+
 ---
 
 ## Start here
@@ -82,6 +86,8 @@ contracts/    abi/<version>/<Contract>.json — the interfaces the records refer
               record names the ABI of the code it runs, so an upgraded proxy points at a newer
               version while a contract whose code never changed keeps its original one
 schemas/      network-manifest.schema.json
+releases/     latest.json — the current release (version, certification run, SDK), written by the
+              release workflow; each release tag names the commit that marked it
 ```
 
 ## Status
