@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "version": "0.5.6",
-  "tag": "v0.5.6",
-  "release": "https://github.com/t3foundry/tasra-releases/releases/tag/v0.5.6",
+  "version": "0.5.7",
+  "tag": "v0.5.7",
+  "release": "https://github.com/t3foundry/tasra-releases/releases/tag/v0.5.7",
   "certified": true,
-  "certificationRun": "20261211T202600Z-f41966ca",
-  "contentCommit": "86502009071782f7e8d084b847f86538cfa03bcb",
+  "certificationRun": "20261214T115413Z-f05341af",
+  "contentCommit": "630ae08ffb73d65edcddd4f04e926ad999110b13",
   "sdkPackage": {
     "name": "@t3foundry/tasra-sdk",
-    "version": "0.5.6"
+    "version": "0.5.7"
   },
   "networkActivation": "Publishing software does not activate a network. The live deployment is named by networks/<network>/current.json in this repository, not by this version."
 }
