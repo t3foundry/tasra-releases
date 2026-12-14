@@ -10,7 +10,7 @@ and the **network records** that tell the SDK where a deployment lives. The impl
 repositories are private; everything needed to build against the network is here or on npm.
 
 <!-- tasra:current-release -->
-**Current release: [v0.5.6](https://github.com/t3foundry/tasra-releases/releases/tag/v0.5.6)** - certified (run `20261211T202600Z-f41966ca`), SDK `@t3foundry/tasra-sdk@0.5.6`. Machine-readable: [`releases/latest.json`](releases/latest.json).
+**Current release: [v0.5.7](https://github.com/t3foundry/tasra-releases/releases/tag/v0.5.7)** - certified (run `20261214T115413Z-f05341af`), SDK `@t3foundry/tasra-sdk@0.5.7`. Machine-readable: [`releases/latest.json`](releases/latest.json).
 <!-- /tasra:current-release -->
 
 ---
