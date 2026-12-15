@@ -3,13 +3,13 @@
   "network": "testnet",
   "chainId": 43113,
   "deploymentId": "tasra-fuji-v1",
-  "revision": 3,
+  "revision": 4,
   "status": "active",
-  "protocolVersion": "0.5.6",
+  "protocolVersion": "0.5.7",
   "verifiedAt": {
-    "blockNumber": "62527041",
-    "blockHash": "0x57d9b873d45fe9b6d07fab67b10884be9eb8e5be1e4319021b4a733851159eb1",
-    "timestamp": "2026-12-12T14:41:37Z"
+    "blockNumber": "62677392",
+    "blockHash": "0x7b881065b96e880c27a4f1728a820c1273643e9880c142a78ef79f0273dc0ef2",
+    "timestamp": "2026-12-15T07:13:44Z"
   },
   "contracts": [
     {
